@@ -4,6 +4,12 @@
 
 [Google Play](https://play.google.com/store/apps/details?id=com.anonymous.CircadianPath) · 100+ downloads · 10+ paying subscribers · The code is private. This page explains how it works.
 
+<p>
+  <img src="images/timeline.png" alt="Daily timeline with wake-up, exercise, study and sleep blocks" height="400">
+  <img src="images/windows.png" alt="Best windows of the day for each activity" height="400">
+  <img src="images/stats.png" alt="Weekly stats and streak" height="400">
+</p>
+
 ## What it does
 
 You answer a few questions about your sleep, light exposure and habits. The app works out whether you are a morning, intermediate or evening type and builds a daily timeline with the best windows for sleep, focus, exercise, meals and sunlight. It sends reminders and tracks your streak.
